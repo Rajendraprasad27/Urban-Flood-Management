@@ -1,0 +1,115 @@
+Timestamp,Zone,Ward,Temperature,Humidity,Rainfall,WindSpeed,FloodRisk
+2026-06-22 02:28:45,Mahadevapura Zone,Horamavu,33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Rammurthynagar,33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Vijnanapura,33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,K R Puram,33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Basavanapura,32.6,75.6,32.6,5.9,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Hudi (NAL Layout),32.92,68.18,43.22,5.15,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Hudi (Kuvempu Layout),32.92,68.18,43.22,5.15,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Hudi (Bilishivale),33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Hudi,32.92,68.18,43.22,5.15,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Devasandra,33.1,67.0,59.2,4.5,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,A Narayanapura,33.1,67.0,59.2,4.5,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Vijnana Nagar,33.1,67.0,59.2,4.5,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Garudachar Palya,32.2,74.2,30.8,5.6,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Kadugodi,32.3,72.3,16.8,6.3,Low
+2026-06-22 02:28:45,Mahadevapura Zone,Hagadur,32.3,72.3,16.8,6.3,Low
+2026-06-22 02:28:45,Mahadevapura Zone,Doddanekkundi,32.2,74.2,30.8,5.6,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Marathahalli,33.1,64.6,56.0,4.4,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,HAL Airport,33.1,64.6,56.0,4.4,Medium
+2026-06-22 02:28:45,Mahadevapura Zone,Varthuru,32.4,73.2,10.9,6.1,Low
+2026-06-22 02:28:45,Mahadevapura Zone,Bellandur,33.1,64.6,56.0,4.4,Medium
+2026-06-22 02:28:45,Bommanahalli Zone,HSR Layout,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Bommanahalli,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Uttarahalli,32.4,62.0,18.5,2.3,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Yelchenahalli,32.4,62.0,18.5,2.3,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Jaraganahalli,32.4,64.1,20.3,3.4,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Puttenahalli,32.4,64.1,20.3,3.4,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Bilekhalli,32.4,64.1,20.3,3.4,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Hongasandra,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Mangammanapalya,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Singasandra,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Begur,31.7,76.8,15.4,3.5,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Arakere,32.4,64.1,20.3,3.4,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Gottigere,31.4,71.6,14.8,3.1,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Konanakunte,32.4,64.1,20.3,3.4,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Anjanapura,32.4,62.0,18.5,2.3,Low
+2026-06-22 02:28:45,Bommanahalli Zone,Vasanthpura,32.4,62.0,18.5,2.3,Low
+2026-06-22 02:28:45,East Zone,Radhakrishna Temple,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Sanjayanagar,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Ganganagar,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Hebbala,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Vishwanath Nagenahalli,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Nagavara,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,HBR Layout,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Banasavadi,33.4,64.5,50.1,5.0,Medium
+2026-06-22 02:28:45,East Zone,Kammanahalli,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Kacharakanahalli,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Kadugondanahalli,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Kushal Nagar,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Kaval Bairasandra,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Manorayanapalya,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Gangenahalli,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Jayachamarajendranagar,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Devara Jevanahalli,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,East Zone,Muneshwara Nagar,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Lingarajapura,32.8,65.3,33.6,4.6,Medium
+2026-06-22 02:28:45,East Zone,Benniganahalli,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,C V Raman Nagar,33.1,67.0,59.2,4.5,Medium
+2026-06-22 02:28:45,East Zone,New Tippasandra,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Maruthi Seva Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Sagayarapuram,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,S K Garden,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Ramaswamy Palya,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Jayamahal,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Pulakeshi Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Sarvagna Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Hoysala Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Jeevanbhima Nagar,32.7,68.0,34.6,3.2,Medium
+2026-06-22 02:28:45,East Zone,Jogupalya,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Halsoor,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Bharathi Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Shivaji Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Vasanth Nagar,32.9,69.0,40.6,2.1,Medium
+2026-06-22 02:28:45,East Zone,Sampangiram Nagar,32.8,68.3,58.3,3.2,Medium
+2026-06-22 02:28:45,East Zone,Shantala Nagar,32.7,68.0,27.9,1.7,Low
+2026-06-22 02:28:45,East Zone,Domlur,32.7,68.0,34.6,3.2,Medium
+2026-06-22 02:28:45,East Zone,Konena Agrahara,33.1,64.6,56.0,4.4,Medium
+2026-06-22 02:28:45,East Zone,Agaram,32.5,63.8,23.6,4.0,Low
+2026-06-22 02:28:45,East Zone,Vannarpet,32.7,68.0,34.6,3.2,Medium
+2026-06-22 02:28:45,East Zone,Nilasandra,32.7,68.0,34.6,3.2,Medium
+2026-06-22 02:28:45,East Zone,Shanthi Nagar,32.7,68.0,27.9,1.7,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Shettihalli,32.6,59.3,11.8,4.2,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Mallasandra,32.8,57.0,4.3,3.5,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Bagalakunte,32.8,57.0,4.3,3.5,Low
+2026-06-22 02:28:45,Dasarahalli Zone,T Dasarahalli,32.8,57.0,4.3,3.5,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Chokkasandra,32.8,60.1,10.8,2.9,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Peenya Industrial Area,32.8,60.1,10.8,2.9,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Rajagopal Nagar,32.8,60.9,11.7,2.5,Low
+2026-06-22 02:28:45,Dasarahalli Zone,Hegganahalli,32.8,60.9,11.7,2.5,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Jalahalli,32.6,59.3,11.8,4.2,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,J P Park,32.8,63.6,18.0,3.1,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Yeshwanthpura,32.8,63.6,18.0,3.1,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,HMT,32.8,63.6,18.0,3.1,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Dodda Bidarakallu,32.8,60.1,10.8,2.9,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Laxmi Devi Nagar,32.8,63.6,18.0,3.1,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Laggere,32.8,63.6,18.0,3.1,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Herohalli,32.8,60.9,11.7,2.5,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Kottegepalya,32.9,65.8,21.4,2.3,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Jnana Bharathi,32.8,61.0,15.9,1.9,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Ullalu,32.5,58.9,15.9,1.2,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Kengeri,32.5,58.9,15.9,1.2,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Rajarajeshwari Nagar,32.4,62.0,18.5,2.3,Low
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Hemmigepura,32.45,60.45,34.4,1.75,Medium
+2026-06-22 02:28:45,Rajarajeshwarinagar Zone,Hemmigepura,32.45,60.45,34.4,1.75,Medium
+2026-06-22 02:28:45,Yelahanka Zone,Kempegowda,31.4,66.5,6.9,5.4,Low
+2026-06-22 02:28:45,Yelahanka Zone,Chowdeshwari,31.4,66.5,6.9,5.4,Low
+2026-06-22 02:28:45,Yelahanka Zone,Atturu,31.4,66.5,6.9,5.4,Low
+2026-06-22 02:28:45,Yelahanka Zone,Yelahanka Satellite Town,31.4,66.5,6.9,5.4,Low
+2026-06-22 02:28:45,Yelahanka Zone,Jakkuru,32.6,59.8,24.6,5.1,Low
+2026-06-22 02:28:45,Yelahanka Zone,Thanisandra,32.6,59.3,14.3,4.8,Low
+2026-06-22 02:28:45,Yelahanka Zone,Byatarayanapura,32.6,59.3,14.3,4.8,Low
+2026-06-22 02:28:45,Yelahanka Zone,Kodigehalli,32.7,65.0,22.3,4.1,Low
+2026-06-22 02:28:45,Yelahanka Zone,Vidyaranyapura,31.4,65.4,7.0,4.9,Low
+2026-06-22 02:28:45,Yelahanka Zone,Dodda Bommasandra,32.6,59.3,11.8,4.2,Low
+2026-06-22 02:28:45,Yelahanka Zone,Kuvempu Nagar,32.6,59.3,11.8,4.2,Low
