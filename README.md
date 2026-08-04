@@ -207,3 +207,20 @@ urban-flood-management/
 
 4. **Access the Dashboard**:
    Open your browser and navigate to `http://localhost:5173`. You should see the Live Dashboard fetching data from the local Flask server.
+
+
+
+## 🚀 Future Enhancements
+
+- Integration with live rainfall and weather APIs for real-time flood prediction.
+- SMS and mobile app notifications for emergency flood alerts.
+- AI-based evacuation route recommendation during flood situations.
+- Drone integration for flood damage assessment.
+- Cloud deployment for improved scalability and reliability.
+
+## 📌 Future Scope
+
+- Predict flood risks using machine learning with historical weather data.
+- Integrate IoT water-level sensors for continuous monitoring.
+- Expand the system to support multiple cities beyond Bengaluru.
+- Develop an Android and iOS mobile application for public alerts.
